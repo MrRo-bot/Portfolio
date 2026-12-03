@@ -59,7 +59,7 @@ const Hero = ({
               className="bg-red-700 p-1 box-decoration-clone outline-1 outline-dashed outline-sky-50 w-10/12 lg:w-max wrap-break-word"
             >
               <p className="mx-auto sm:text-lg lg:text-2xl text-sky-50 font-light">
-                REACT & NATIVE DEVELOPER | UI UX DEVELOPER |{" "}
+                REACT DEVELOPER | UI UX DEVELOPER |{" "}
                 <span className="relative">
                   MUSIC
                   <img

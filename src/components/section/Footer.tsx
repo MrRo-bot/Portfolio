@@ -14,7 +14,7 @@ const Footer = () => {
               <span className="font-extrabold text-4xl lg:text-8xl text-sky-50 strokeClass2">
                 — React.js —
               </span>{" "}
-              {"Expo(Native)"}{" "}
+              {/* {"Expo(Native)"}{" "} */}
               <span className="font-extrabold text-4xl lg:text-8xl text-sky-50 strokeClass2">
                 — HTML / CSS —
               </span>{" "}

@@ -41,7 +41,7 @@ export const projects: Projects[] = [
     demoLink: "",
   },
   {
-    title: "Second Cerebro (ongoing)",
+    title: "Second Cerebro",
     description: "An AI-Powered Second Brain",
     skills: [
       "Next.js 16",
@@ -50,15 +50,18 @@ export const projects: Projects[] = [
       "TypeScript",
       "TailwindCSS",
       "shadcn",
+      "better-auth",
       "Zod",
-      "openai",
+      "OpenAI",
+      "Gemini",
+      "Groq",
       "tiptap",
       "react-force-graph",
     ],
     src: "",
     poster: "",
     githubLink: "https://github.com/MrRo-bot/second-cerebro",
-    demoLink: "https://github.com/MrRo-bot/second-cerebro",
+    demoLink: "https://second-cerebro.vercel.app",
   },
   {
     title: "Wetter Mobile",
@@ -213,7 +216,7 @@ export const logos: { [key: string]: string } = {
   npm: "npm.svg",
   Redux: "redux.svg",
   SASS: "sass.svg",
-  Expo: "expo.svg",
+  // Expo: "expo.svg",
 };
 
 export const links: { name: string; link: string }[] = [
